@@ -1,0 +1,19 @@
+2026-03-14 15:49:08 [info]: 🚀 Pathfinder API running on port 5000 [development]
+2026-03-14 15:49:08 [info]: ✅ MongoDB connected: localhost
+2026-03-14 15:49:11 [info]: User logged in: priya@mailinator.com
+2026-03-14 15:49:16 [error]: AI Error [401]: invalid x-api-key
+2026-03-14 15:53:27 [info]: 🚀 Pathfinder API running on port 5000 [development]
+2026-03-14 15:53:27 [info]: ✅ MongoDB connected: localhost
+2026-03-14 15:57:38 [info]: User logged in: priya@mailinator.com
+2026-03-14 16:02:10 [info]: 🚀 Pathfinder API running on port 5000 [development]
+2026-03-14 16:02:10 [info]: ✅ MongoDB connected: localhost
+2026-03-14 16:02:26 [info]: 🚀 Pathfinder API running on port 5000 [development]
+2026-03-14 16:02:26 [info]: ✅ MongoDB connected: localhost
+2026-03-14 16:02:32 [error]: AI Error [400] [Anthropic Claude]: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-03-14 16:03:53 [error]: AI Error [400] [Anthropic Claude]: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-03-14 16:15:29 [info]: User logged in: priya@mailinator.com
+2026-03-14 16:16:50 [error]: AI Error [400] [Anthropic Claude]: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+2026-03-14 20:11:54 [info]: 🚀 Pathfinder API running on port 5000 [development]
+2026-03-14 20:11:54 [info]: ✅ MongoDB connected: localhost
+2026-03-14 20:11:58 [info]: User logged in: priya@mailinator.com
+2026-03-14 20:12:23 [error]: AI Error [400] [Anthropic Claude]: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
